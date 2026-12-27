@@ -4,6 +4,11 @@ Artwork: a tiny, earnest kitchen robot dusted in flour, standing on a stool,
 proudly holding a hilariously lopsided oversized sourdough loaf with a spirit
 level resting on the counter.
 
+The gag: the loaf is so badly off-kilter that a spirit level was consulted
+on the counter — and it clearly didn't help. The robot's pride is the point;
+the crooked crumb is the joke, and the little level on the counter is the
+visual punchline.
+
 Behavior:
   1. Locate entry.png next to this script (independent of the current
      working directory).
@@ -26,6 +31,9 @@ import struct
 import sys
 
 PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"  # 8-byte PNG file signature
+# Guard: entry.png must be exactly 1024x1024 and at most 1 MiB. validate_png()
+# fails loudly (clear message, exit 1) on any violation; this script never
+# re-encodes or resizes, so a mismatch means the source artwork is wrong.
 MAX_BYTES = 1048576  # 1 MiB hard cap on the artwork size
 EXPECTED_DIMENSIONS = (1024, 1024)
 DEFAULT_OUTPUT_DIR = "/output"

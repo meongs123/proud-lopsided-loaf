@@ -6,7 +6,7 @@
 
 [Bounty: One image: a friendly robot trying to bake](https://make.fun/bounty/u-bryanphan-one-image-a-friendly-robot-trying-to-bake-8cfae706)
 
-A tiny, flour-dusted kitchen robot perches on a stool in a warm sunlit kitchen, beaming with pride while it presents a hilariously lopsided sourdough loaf — comically bigger than its little head. A spirit level rests on the counter beside it: this one's crust was measured twice, and it clearly didn't come out square. But nobody's doubting the feeling inside that round, earnest chassis.
+A tiny, flour-dusted kitchen robot perches on a stool in a warm sunlit kitchen, beaming with pride while it presents a hilariously lopsided sourdough loaf — comically bigger than its little head. The crooked loaf is the joke; a spirit level resting on the counter beside it is the visual punchline, because this one's crust was measured twice and clearly didn't come out square. But nobody's doubting the feeling inside that round, earnest chassis.
 
 ## How it runs
 
