@@ -1,13 +1,14 @@
 """Entry point for the make.fun image bounty "Proud of the Lopsided Loaf".
 
-Artwork: a tiny, earnest kitchen robot dusted in flour, standing on a stool,
-proudly holding a hilariously lopsided oversized sourdough loaf with a spirit
-level resting on the counter.
+Artwork: a tiny, earnest kitchen robot dusted in flour, grinning proudly as
+it lifts a giant, hilariously lopsided twisted sourdough loaf overhead like
+a trophy. Its belly is a glowing oven window, a whisk serves as its
+antenna, and a flour bowl lies spilled on the table.
 
-The gag: the loaf is so badly off-kilter that a spirit level was consulted
-on the counter — and it clearly didn't help. The robot's pride is the point;
-the crooked crumb is the joke, and the little level on the counter is the
-visual punchline.
+The gag: the loaf is so badly off-kilter it can only be called a twisted
+lopsided trophy — and the little robot beams as if it won the gold medal.
+The proud grin, the glowing oven belly, and the whisk antenna make the
+charmer; the twisted loaf hoisted overhead is the punchline.
 
 Behavior:
   1. Locate entry.png next to this script (independent of the current
